@@ -13,6 +13,7 @@
     ],
     "require": {
         "phpoffice/phpspreadsheet": "^5.1",
-        "endroid/qr-code": "^4.7"
+        "endroid/qr-code": "^4.7",
+        "setasign/fpdf": "^1.8"
     }
 }

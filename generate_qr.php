@@ -11,14 +11,13 @@ use Endroid\QrCode\Encoding\Encoding;
 use Endroid\QrCode\ErrorCorrectionLevel\ErrorCorrectionLevelHigh;
 use Endroid\QrCode\Color\Color;
 
-// 🔗 URL de la page de validation
-$url = "http://localhost:8889/src/index.php";
+$url = "http://localhost:8888/index.php";
 
-// ===== CONFIGURATION QR CODE =====
-$size = 300; // taille en pixels
+
+$size = 300; 
 $foregroundColor = new Color(27, 174, 112); // #1BAE70
 $backgroundColor = new Color(255, 255, 255); // blanc
-$format = 'png'; // 'png' ou 'jpg'
+$format = 'png'; 
 
 // ===== Création du QR code =====
 $qr = QrCode::create($url)

@@ -1,0 +1,18 @@
+{
+    "name": "libscode/saloumpharma_event_presence_confirm",
+    "description": "v",
+    "autoload": {
+        "psr-4": {
+            "Libscode\\SaloumpharmaEventPresenceConfirm\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "libscode"
+        }
+    ],
+    "require": {
+        "phpoffice/phpspreadsheet": "^5.1",
+        "endroid/qr-code": "^4.7"
+    }
+}
